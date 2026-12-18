@@ -16,3 +16,7 @@ Advisors: Ricardo Dahab and Diego F. Aranha <br/>
 <b>Discrete sampling from lattices.</b> Usual Gaussian sampler, which is quite similiar to Klein's, Klein's and Peikert's methods, and the compact Gaussian sampler of (Lyubashevsky and Prest, 2015).</br>
 <b>Ongoing.</b> Hybrid sampler of (Ducas and Prest, 2015) for discrete Gaussian sampling from lattices.
 </p>
+
+## SAST Tools
+
+[PVS-Studio](https://pvs-studio.com/en/pvs-studio/?utm_source=website&utm_medium=github&utm_campaign=open_source) - static code analyzer for Enterprise (C, C++, C#, Go, and Java) and Web (JS and TS) development.
